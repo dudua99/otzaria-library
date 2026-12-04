@@ -1,0 +1,39 @@
+חברותא על בבא בתרא 6789 12644 {"runs": 697, "lines": 943, "skip_runs": 1123, "skip_lines": 1649, "multi_skip": 0, "hd": 0}
+חברותא על בבא מציעא 6790 12958 {"runs": 608, "lines": 827, "skip_runs": 1107, "skip_lines": 1854, "multi_skip": 0, "hd": 0}
+חברותא על בבא קמא 6791 11693 {"runs": 409, "lines": 525, "skip_runs": 1121, "skip_lines": 1646, "multi_skip": 0, "hd": 0}
+חברותא על ביצה 6792 4421 {"runs": 229, "lines": 326, "skip_runs": 399, "skip_lines": 644, "multi_skip": 0, "hd": 0}
+חברותא על בכורות 6793 5511 {"runs": 163, "lines": 221, "skip_runs": 384, "skip_lines": 537, "multi_skip": 0, "hd": 0}
+חברותא על ברכות 6794 5922 {"runs": 97, "lines": 102, "skip_runs": 222, "skip_lines": 262, "multi_skip": 0, "hd": 0}
+חברותא על גיטין 6795 10178 {"runs": 576, "lines": 748, "skip_runs": 932, "skip_lines": 1365, "multi_skip": 0, "hd": 0}
+חברותא על הוריות 6796 1675 {"runs": 109, "lines": 125, "skip_runs": 148, "skip_lines": 201, "multi_skip": 0, "hd": 0}
+חברותא על זבחים 6797 7782 {"runs": 159, "lines": 250, "skip_runs": 663, "skip_lines": 882, "multi_skip": 0, "hd": 1}
+חברותא על חגיגה 6798 3278 {"runs": 249, "lines": 369, "skip_runs": 249, "skip_lines": 423, "multi_skip": 0, "hd": 0}
+חברותא על חולין 6799 11280 {"runs": 321, "lines": 394, "skip_runs": 748, "skip_lines": 1169, "multi_skip": 0, "hd": 0}
+חברותא על יבמות 6800 19784 {"runs": 1724, "lines": 2763, "skip_runs": 1714, "skip_lines": 3556, "multi_skip": 0, "hd": 0}
+חברותא על יומא 6801 9695 {"runs": 599, "lines": 851, "skip_runs": 719, "skip_lines": 1166, "multi_skip": 0, "hd": 0}
+חברותא על כריתות 6802 2802 {"runs": 102, "lines": 154, "skip_runs": 183, "skip_lines": 268, "multi_skip": 0, "hd": 0}
+חברותא על כתובות 6803 11947 {"runs": 623, "lines": 906, "skip_runs": 914, "skip_lines": 1586, "multi_skip": 0, "hd": 0}
+חברותא על מגילה 6804 3141 {"runs": 102, "lines": 128, "skip_runs": 176, "skip_lines": 207, "multi_skip": 0, "hd": 0}
+חברותא על מועד קטן 6805 3414 {"runs": 131, "lines": 167, "skip_runs": 256, "skip_lines": 350, "multi_skip": 0, "hd": 0}
+חברותא על מכות 6806 3581 {"runs": 332, "lines": 499, "skip_runs": 334, "skip_lines": 584, "multi_skip": 0, "hd": 0}
+חברותא על מנחות 6807 8869 {"runs": 196, "lines": 247, "skip_runs": 662, "skip_lines": 932, "multi_skip": 0, "hd": 0}
+חברותא על מעילה 6808 1625 {"runs": 77, "lines": 137, "skip_runs": 233, "skip_lines": 526, "multi_skip": 0, "hd": 0}
+חברותא על נדה 6809 6720 {"runs": 211, "lines": 286, "skip_runs": 473, "skip_lines": 725, "multi_skip": 0, "hd": 0}
+חברותא על נדרים 6810 7033 {"runs": 524, "lines": 763, "skip_runs": 637, "skip_lines": 1161, "multi_skip": 0, "hd": 0}
+חברותא על נזיר 6811 5758 {"runs": 387, "lines": 644, "skip_runs": 509, "skip_lines": 990, "multi_skip": 0, "hd": 0}
+חברותא על סוטה 6812 5764 {"runs": 317, "lines": 410, "skip_runs": 446, "skip_lines": 719, "multi_skip": 0, "hd": 0}
+חברותא על סוכה 6813 4852 {"runs": 227, "lines": 341, "skip_runs": 320, "skip_lines": 465, "multi_skip": 0, "hd": 0}
+חברותא על סנהדרין 6814 14201 {"runs": 778, "lines": 1075, "skip_runs": 1298, "skip_lines": 2095, "multi_skip": 0, "hd": 0}
+חברותא על עבודה זרה 6815 7931 {"runs": 412, "lines": 544, "skip_runs": 844, "skip_lines": 1503, "multi_skip": 0, "hd": 0}
+חברותא על עירובין 6816 13462 {"runs": 899, "lines": 1411, "skip_runs": 1340, "skip_lines": 2460, "multi_skip": 0, "hd": 0}
+חברותא על ערכין 6817 2262 {"runs": 33, "lines": 53, "skip_runs": 167, "skip_lines": 226, "multi_skip": 0, "hd": 0}
+חברותא על פסחים 6818 13502 {"runs": 850, "lines": 1314, "skip_runs": 1078, "skip_lines": 2068, "multi_skip": 0, "hd": 0}
+חברותא על קידושין 6819 11513 {"runs": 926, "lines": 1489, "skip_runs": 1028, "skip_lines": 2051, "multi_skip": 0, "hd": 0}
+חברותא על ראש השנה 6820 5373 {"runs": 506, "lines": 726, "skip_runs": 527, "skip_lines": 956, "multi_skip": 0, "hd": 0}
+חברותא על שבועות 6821 4091 {"runs": 203, "lines": 257, "skip_runs": 318, "skip_lines": 476, "multi_skip": 0, "hd": 0}
+חברותא על שבת 6822 15419 {"runs": 810, "lines": 1072, "skip_runs": 874, "skip_lines": 1386, "multi_skip": 0, "hd": 0}
+חברותא על שקלים 6823 3521 {"runs": 517, "lines": 836, "skip_runs": 162, "skip_lines": 428, "multi_skip": 0, "hd": 10}
+חברותא על תמורה 6824 3353 {"runs": 154, "lines": 247, "skip_runs": 427, "skip_lines": 796, "multi_skip": 0, "hd": 0}
+חברותא על תמיד 6825 708 {"runs": 41, "lines": 58, "skip_runs": 39, "skip_lines": 59, "multi_skip": 0, "hd": 0}
+חברותא על תענית 6826 4126 {"runs": 297, "lines": 399, "skip_runs": 284, "skip_lines": 388, "multi_skip": 0, "hd": 0}
+TOTAL {"runs": 15595, "lines": 22607, "skip_runs": 23058, "skip_lines": 38759, "multi_skip": 0, "hd": 11}
